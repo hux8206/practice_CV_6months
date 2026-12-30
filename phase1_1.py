@@ -45,4 +45,3 @@ def b3() :
             print(f"{i}:height khong phai am/so")
         if len(s3) > 2 : 
             print(f"{i}: sai dinh dang WxH")
-b3()
